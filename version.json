@@ -1,6 +1,6 @@
 {
-  "latest": "2.1.0",
-  "build": 15,
-  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v2.1.0-v2/app-release.apk",
-  "notes": "UPDATE 2.1.0 ✨\n\n- PERBAIKI SYSTEM SEARCH\n- KIRIM FOTO/VIDEO DI ROOM PUBLIK\n- FITUR PERTEMANAN DAN CHAT PRIVAT\n- KUNCI LAYAR SAAT NONTON\n- SHARE ANIME MULTI PLATFORM"
+  "latest": "2.2.0",
+  "build": 16,
+  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v2.2.0/app-release.apk",
+  "notes": "UPDATE 2.2.0 ✨\n\n- UPDATE SISTEM KEAMANAN\n- "
 }
