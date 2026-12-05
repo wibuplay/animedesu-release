@@ -1,6 +1,6 @@
 {
-  "latest": "2.2.0",
-  "build": 16,
-  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v2.2.0/app-release.apk",
-  "notes": "UPDATE 2.2.0 ✨\n\n- UPDATE SISTEM KEAMANAN\n- "
+  "latest": "2.3.0",
+  "build": 20,
+  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v2.3.0/app-release.apk",
+  "notes": "UPDATE 2.3.0 ✨\n\n- UPDATE FITUR NOBAR\n- "
 }
