@@ -1,6 +1,6 @@
 {
-  "latest": "2.6.0",
-  "build": 22,
-  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v2.6.0/app-release.apk",
-  "notes": "UPDATE 2.6.0 ✨\n\n- PERUBAHAN HALMANA LOGIN DOANG :v\n "
+  "latest": "2.7.0",
+  "build": 27,
+  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v2.7.0/app-release.apk",
+  "notes": "UPDATE 2.7.0 ✨\n\n- FIX BUG TOP WIBU\n "
 }
