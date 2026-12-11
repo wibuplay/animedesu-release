@@ -1,6 +1,6 @@
 {
-  "latest": "2.7.0",
-  "build": 27,
-  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v2.7.0/app-release.apk",
-  "notes": "UPDATE 2.7.0 ✨\n\n- FIX BUG TOP WIBU\n "
+  "latest": "2.8.0",
+  "build": 28,
+  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v2.8.0/app-release.apk",
+  "notes": "UPDATE 2.8.0 ✨\n\n- FIX BUG TOP WIBU\n "
 }
