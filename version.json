@@ -1,6 +1,6 @@
 {
-  "latest": "3.0.0",
-  "build": 30,
-  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v3.0.0/app-release.apk",
-  "notes": "UPDATE 3.0.0 ✨\n\n- FIX BUG SYNCY\n- ADD BINGKAI PP "
+  "latest": "3.1.0",
+  "build": 31,
+  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v3.1.0/app-release.apk",
+  "notes": "UPDATE 3.1.0 ✨\n\n- FIX BUG SYNCY\n- FIX KEAMANAN SERVER + Migrasi server "
 }
