@@ -3,5 +3,5 @@
   "build": 36,
   "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v3.6.0/app-release.apk",
   "desktop": "https://github.com/wibuplay/animedesu-release/releases/download/v3.6.0/animedesu-setup-3.6.0.exe",
-  "notes": "UPDATE 3.6.0 ✨\n\n- FIX BUG SYNCY SERVER\n- FIX BUG STATUS ON/OFF AKUN\n- FIX BUG NICKNAME LEADERBOARD "
+  "notes": "UPDATE 3.6.0 ✨\n\n- FIX BUG SYNCY SERVER\n- FIX BUG STATUS ON/OFF AKUN\n- FIX BUG NICKNAME LEADERBOARD"
 }
