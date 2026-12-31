@@ -2,6 +2,8 @@
   "latest": "3.8.0",
   "build": 38,
   "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v3.8.0/app-release.apk",
-  "desktop": "https://github.com/wibuplay/animedesu-release/releases/download/v3.6.0/animedesu-setup-3.6.0.exe",
+  "desktopLatest": "3.8.0",
+  "desktopBuild": 38,
+  "desktop": "https://github.com/wibuplay/animedesu-release/releases/download/desktop-v3.8.0/animedesu-setup-3.8.0.exe",
   "notes": "UPDATE 3.8.0 ✨\n\n- FIX BUG :V"
 }
