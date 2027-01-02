@@ -1,7 +1,7 @@
 {
   "latest": "4.0.0",
   "build": 40,
-  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/v4.0.0/app-release.apk",
+  "apk": "https://github.com/wibuplay/animedesu-release/releases/download/andro-v4.0.0/app-release.apk",
   "desktopLatest": "3.8.0",
   "desktopBuild": 38,
   "desktop": "https://github.com/wibuplay/animedesu-release/releases/download/desktop-v3.8.0/animedesu-setup-3.8.0.exe",
